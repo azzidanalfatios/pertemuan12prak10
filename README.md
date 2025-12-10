@@ -1,0 +1,1 @@
+# pertemuan12prak10
